@@ -13,7 +13,7 @@ const counterSlice = createSlice({
             state.count--;
         },
         incrementByValue: (state,action) => {
-            state.count += action.payload;
+            state.count += Number(action.payload);
         },
     }
 
