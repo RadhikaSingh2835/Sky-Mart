@@ -30,6 +30,7 @@
 import React from "react";
 import { useAuth } from "../hooks/authHook";
 
+
 function Login() {
  let { navigate, register, handleSubmit, errors , loginForm } = useAuth();
   
@@ -69,7 +70,7 @@ function Login() {
             </p>
           </div>
 
-          <form onSubmit={handleSubmit(loginForm)} className="space-y-5">
+          <form onSubmit={handleSubmit (loginForm)} className="space-y-5">
 
             {/* Email */}
             <div>
